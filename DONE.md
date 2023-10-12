@@ -36,7 +36,8 @@
 - [ ] Testi.
 - [ ] Papildināt repozitoriju.
 - [ ] Papildināt wiki. 
-- [ ] Wiki izveidot DONE page. Aprakstīt padarīto.
+- [X] Wiki izveidot DONE page. Aprakstīt padarīto.
+  - Jūs esat šeit. 
 - [ ] Izmantojot **https://app.diagrams.net/** aprakstīt infrastruktūru. Bildes izvietot projekta Wiki. 
 
 ## _Docker_ uzstādīšana
