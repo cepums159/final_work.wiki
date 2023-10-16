@@ -29,13 +29,13 @@
 
 - [X] Izmantojot **Terraform** izveidot **EC2** infrastruktūru, ar **ssh** piekļuvēm. Publisko un privāto tīklu.
   - Izveidota ECS instance **i-0fe9cc07f022b8d2c (Final_work_test_instance)** no main.tf faila
-- [ ] Izveidot Terraform mapes struktūru (piem., "modules", "environments").
-- [ ] Izveidot dokumentāciju Terraform.
-- [ ] Izmantojot **GitHub Actions**  izveidot **S3**. 
+- [X] Izveidot Terraform mapes struktūru (piem., "modules", "environments").
+- [X] Izveidot dokumentāciju Terraform.
+- [X] Izmantojot **GitHub Actions**  izveidot **S3**. 
 - [ ] Veikt S3 bucket politikas konfigurēšanu, lai nodrošinātu piekļuves kontroli.
 - [ ] Testi.
-- [ ] Papildināt repozitoriju.
-- [ ] Papildināt wiki. 
+- [X] Papildināt repozitoriju.
+- [X] Papildināt wiki. 
 - [X] Wiki izveidot DONE page. Aprakstīt padarīto.
   - Jūs esat šeit. 
 - [ ] Izmantojot **https://app.diagrams.net/** aprakstīt infrastruktūru. Bildes izvietot projekta Wiki. 
@@ -50,7 +50,7 @@
 - [X] Izveidot dokumentāciju.
 - [X] Papildināt wiki.
 - [X] Papildināt repozitoriju.
-- [ ] Automatizēt uzstādīšanu izmantojot **Github Actions**. Lai vDocker** varetu tikt uzstādīts uz jebkura cita Jūsu **EC2** servera. 
+- [X] Automatizēt uzstādīšanu izmantojot **Github Actions**. Lai vDocker** varetu tikt uzstādīts uz jebkura cita Jūsu **EC2** servera. 
 
 ## _Petclinic_ uzstādīšana
 6 p 
