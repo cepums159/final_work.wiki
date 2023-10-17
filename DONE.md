@@ -38,7 +38,8 @@
 - [X] Papildināt wiki. 
 - [X] Wiki izveidot DONE page. Aprakstīt padarīto.
   - Jūs esat šeit. 
-- [ ] Izmantojot **https://app.diagrams.net/** aprakstīt infrastruktūru. Bildes izvietot projekta Wiki. 
+- [X] Izmantojot **https://app.diagrams.net/** aprakstīt infrastruktūru. 
+![infrastruktura](https://github.com/cepums159/final_work/raw/main/images/Fita-2.drawio.png)
 
 ## _Docker_ uzstādīšana
 2 p
