@@ -11,11 +11,14 @@ Tāpat Docker image tiek kopēts DockerHub.
 
 ![Infrastruktura](https://github.com/cepums159/final_work/blob/main/images/Fita-2.drawio.png)
 ***
-### Detalizēta uzdevumu izpilde atzīmēta un aprkastīta Wiki [DONE](https://github.com/cepums159/final_work/wiki/DONE) sadaļā. 
+Detalizēta uzdevumu izpilde atzīmēta un aprkastīta Wiki [DONE](https://github.com/cepums159/final_work/wiki/DONE) sadaļā. 
 
 
-Papilduzdevums ar Docker images - izveidot docker image no konteinera: [pamācība](https://www.dataset.com/blog/create-docker-image/)
-Ekrānšāviņi no uzdevuma izpildes:
+### Papilduzdevums ar Docker images - izveidot docker image no konteinera 
+
+- [pamācība](https://www.dataset.com/blog/create-docker-image/)
+
+- Ekrānšāviņi no uzdevuma izpildes:
 ![screen-1](https://github.com/cepums159/final_work/assets/30258260/6e890442-74e2-470d-a3a4-c541e3f07ca7)
 ![screen-2](https://github.com/cepums159/final_work/assets/30258260/57796d90-e4e4-4c11-b121-95b800cab301)
 
